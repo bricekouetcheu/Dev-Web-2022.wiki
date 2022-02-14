@@ -8,14 +8,11 @@
 
 # User Stories
 ## Importance : Très élevée
-- **US- 1 ** : `Connexion` :
- En tant qu’utilisateur du site web, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin d’utiliser les fonctionnalités du site web.
+- **US - 1 ** : `Connexion` : En tant qu’utilisateur du site web, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin d’utiliser les fonctionnalités du site web.
 Le formulaire de connexion contiendra des champs : adresse mail et mot de passe
-* US-2 : Inscription
- En tant qu’utilisateur du site web, j'aimerais un formulaire d’inscription, afin d’utiliser les fonctionnalités du site web.
+- **US - 2** : `Inscription` : En tant qu’utilisateur du site web, j'aimerais un formulaire d’inscription, afin d’utiliser les fonctionnalités du site web.
 Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail unique, et mot de passe.
-
-* US-3 : Page accueille 
+- **US - 3** : `Page d'accueil` :
  En tant qu’utilisateur du site web, j'aimerais une page d'accueil, afin de voir les fonctionnalités essentielles du site web.
 # Importance : Élevée
 * US-4 : recherche livre
