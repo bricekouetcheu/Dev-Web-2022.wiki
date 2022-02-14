@@ -8,7 +8,7 @@
 
 # User Stories
 ## Importance : Très élevée
-* US-1 : Connexion
+- **US- 1 ** : `Connexion` :
  En tant qu’utilisateur du site web, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin d’utiliser les fonctionnalités du site web.
 Le formulaire de connexion contiendra des champs : adresse mail et mot de passe
 * US-2 : Inscription
