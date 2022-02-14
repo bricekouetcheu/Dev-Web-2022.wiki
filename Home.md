@@ -12,7 +12,8 @@ Montalto Logan | Logan-Montalto | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Un libraire souhaiterait un espace où ses clients et clientes puissent commenter leurs lectures et en discuter,
+dans l’esprit d’un dazibao. 
 
 ## Technologies choisies
 
