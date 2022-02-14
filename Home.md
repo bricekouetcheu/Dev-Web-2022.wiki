@@ -5,9 +5,9 @@
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
 Brice kouetcheu | BriceKouetcheu| [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Beaufils Liam | LiamBeaufils | [Lien US] | [Lien US] 
+Devashish Basnet | Devashish7777 | [Lien US] | [Lien US] 
+Montalto Logan | Logan-Montalto | [Lien US] | [Lien US] 
 
 
 ## Description du projet
