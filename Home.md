@@ -16,8 +16,8 @@ Montalto Logan | Logan-Montalto | [Lien US] | [Lien US]
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : node Js
+* Frontend : React Js
 * ... 
 
 ## Site du projet
