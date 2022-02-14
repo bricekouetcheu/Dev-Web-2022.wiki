@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Brice kouetcheu | [pseudo] | [Lien US] | [Lien US] 
+Brice kouetcheu | BriceKouetcheu| [Lien US] | [Lien US] 
 [nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
