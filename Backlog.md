@@ -11,33 +11,33 @@
 ## US-1 : Connexion
  En tant qu’utilisateur du site web, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin d’utiliser les fonctionnalités du site web.
 Le formulaire de connexion contiendra des champs : adresse mail et mot de passe
-##US-2 : Inscription
+## US-2 : Inscription
  En tant qu’utilisateur du site web, j'aimerais un formulaire d’inscription, afin d’utiliser les fonctionnalités du site web.
 Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail unique, et mot de passe.
 
-##US-3 : Page accueille 
+## US-3 : Page accueille 
  En tant qu’utilisateur du site web, j'aimerais une page d'accueil, afin de voir les fonctionnalités essentielles du site web.
-#Importance : Élevée
-##US-4 : recherche livre
+# Importance : Élevée
+## US-4 : recherche livre
  En tant qu’utilisateur du site web, j'aimerais pouvoir chercher le livre de mon choix afin de voir les fonctionnalités disponibles sur le livre sélectionné.
-##US-7: confirmation compte
+## US-7: confirmation compte
 En tant qu’administrateur, j’aimerais pouvoir accepter/refuser des comptes en attente d’inscription afin de contrôler les comptes.
 #Importance : Moyenne
-##US-5 : commenter livre
+## US-5 : commenter livre
  En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
  
  
  
  
-#Importance : Faible
-##US-6: suppression commentaires
+# Importance : Faible
+## US-6: suppression commentaires
 En tant qu’administrateur, j’aimerais supprimer des commentaires afin de n’avoir que des commentaires respectueux.
-##US-8: suppression compte
+## US-8: suppression compte
 En tant qu’administrateur, j’aimerais supprimer des comptes afin de ne garder que les comptes respectant les conditions d’utilisation.
-##US-9: Evaluation des livres
+## US-9: Evaluation des livres
 En tant qu'utilisateur du site web, j’aimerais pouvoir noter le livre afin de laisser une cote.
-##US-10: Utilité d’un commentaire
+## US-10: Utilité d’un commentaire
 En tant qu'utilisateur du site web, j’aimerais pouvoir signaler un commentaire de livre afin d’exprimer le fait que celui-ci nous a été utile.
-##US-11: Tri des commentaires
+## US-11: Tri des commentaires
 En tant qu'utilisateur du site web, j’aimerais trier les commentaires d’un livre en fonction de la date de publication, de la sa note et du nombre de personnes qui ont trouvé ce commentaire utile afin de pouvoir voir directement les commentaires qui nous intéressent.
 
