@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 08 - Projet Dazibao littéraire
 
 ## Membres du groupe
 
