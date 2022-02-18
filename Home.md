@@ -41,7 +41,7 @@ dans l’esprit d’un dazibao.
 ## Planning réunion
 | Lundi        | Mardi         | Mercredi     | Jeudi         | Vendredi       | Samedi        | Dimanche      |
 |--------------|---------------|--------------|---------------|----------------|---------------|---------------|
-| Oui          | Non           | Oui          | Non           |    Oui         | Non           | Oui           |
+|          Oui | Non           | Oui          | Non           |    Oui         | Non           | Oui           |
 
 # Outils utilisés
 
