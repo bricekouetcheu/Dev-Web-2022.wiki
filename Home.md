@@ -48,13 +48,13 @@ dans l’esprit d’un dazibao.
 !scope=col|Vendredi
 !scope=col|Samedi
 !scope=col|Dimanche
-|--
-|width="50%"| X
-| -
+|-
+|width="50%"| X  
+|  
 | X
-| -
-| -
-| -
+| 
+| 
+| 
 | X
 |}
 
