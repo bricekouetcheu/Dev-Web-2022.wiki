@@ -39,10 +39,8 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-| Lundi | Mardi     | Mercredi | Jeudi
+| Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
 |              |                       |                    |
 
 # Outils utilisés
