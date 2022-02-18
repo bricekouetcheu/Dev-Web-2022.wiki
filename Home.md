@@ -39,7 +39,6 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-| class="wikitable center" style="width:100%;"
 |-
 | style="width:120px;" | Imbert || du germanique ''im'' «immense» et ''berht'' «brillant».
 |-
