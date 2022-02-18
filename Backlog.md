@@ -1,10 +1,8 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : le libraire, fonctionnalités en plus
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur : les clients potentiels, aucun privilège
 
 # User Stories
 ## Importance : Très élevée
