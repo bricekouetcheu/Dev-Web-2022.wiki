@@ -38,7 +38,7 @@ dans l’esprit d’un dazibao.
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
 # Organisation du groupe
-{| +Titre Planning réunion
+## Planning réunion
 | Lundi        | Mardi         | Mercredi  | Jeudi      | Vendredi    | Samedi     | Dimanche  |
 |--------------|---------------|-----------|------------|-------------|------------|-----------|
 | Cours        | Non           | Oui       | Non        | Oui         | Non        | Oui       |
