@@ -16,12 +16,14 @@ Un libraire souhaiterait un site web permettant à ses clients et clientes de co
 dans l’esprit d’un dazibao. 
 
 
-## Technologies choisies
+# Technologies choisies
 
-* Backend : node Js
-* Frontend : 
-* React Js
-* Bootstrap
+# Backend : 
+# node Js
+# Mongo DB
+# Frontend : 
+## React Js
+## Bootstrap
 
 ## Site du projet
 
