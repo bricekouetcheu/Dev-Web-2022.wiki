@@ -49,8 +49,8 @@ dans l’esprit d’un dazibao.
 !scope=col|Samedi
 !scope=col|Dimanche
 |-
-|width="50%"| X  
-|  o
+| X  
+| o
 | X
 | o
 | o
