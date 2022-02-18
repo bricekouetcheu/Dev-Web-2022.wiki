@@ -61,4 +61,5 @@ On utilise 4 tableau :
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+* Git kraken
+* Discord
