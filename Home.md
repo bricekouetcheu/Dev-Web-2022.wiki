@@ -20,8 +20,8 @@ dans l’esprit d’un dazibao.
 
 * Backend : node Js
 * Frontend : 
-** React Js
-** Bootstrap
+* React Js
+* Bootstrap
 
 ## Site du projet
 
