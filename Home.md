@@ -19,8 +19,8 @@ dans l’esprit d’un dazibao.
 ## Technologies choisies
 
 * Backend : node Js
-* Frontend : React Js
-* ... 
+* Frontend : **React Js
+  ** Bootstrap
 
 ## Site du projet
 
