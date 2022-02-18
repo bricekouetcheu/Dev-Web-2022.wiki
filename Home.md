@@ -39,7 +39,7 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions minimum une fois par semaine, ]
+[1][2][3]
 
 
 # Outils utilisés
