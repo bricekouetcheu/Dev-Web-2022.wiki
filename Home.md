@@ -49,7 +49,7 @@ dans l’esprit d’un dazibao.
 
 Le git-flow présente le système de branches suivant :
 
-[(https://www.nicoespeon.com/static/git-flow-branching-model-86b9c1cb60d6bba0e2ec6867d021f728-e0740.jpg)]
+![git-flow-branching-model-86b9c1cb60d6bba0e2ec6867d021f728-e0740](https://user-images.githubusercontent.com/63115818/154664346-7b90c11c-1c5d-45c7-9ee4-d1d19ca651cc.jpg)
 
 ## Gestionnaire de tâches
 
