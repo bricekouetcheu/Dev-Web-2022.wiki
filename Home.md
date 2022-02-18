@@ -39,9 +39,9 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-| Lundi        | Mardi                 | Mercredi           |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
+| Lundi        | Mardi         | Mercredi  | Jeudi      | Vendredi    | Samedi     | Dimanche
+|--------------|---------------|-----------|------------|-------------|------------|
+| Cours        | Non           | Oui       | Non        | Oui         | Non        | Oui
 
 # Outils utilisés
 
