@@ -23,7 +23,7 @@ Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail 
 - **US - 5** : `Commenter Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
 
 - **US - 14** : `Charte` :
- En tant qu’Administrateur du site web, j'aimerais une charte, afin de que les utilisateurs respecte les condition d'utilisation du site web.
+ En tant qu’Administrateur du site web, j'aimerais une charte, afin que les utilisateurs respecte les condition d'utilisation du site web.
 
 ## Importance : Faible
 - **US - 6** : `Suppression commentaires` : En tant qu’administrateur, j’aimerais supprimer des commentaires afin de n’avoir que des commentaires dans le bon contexte.
