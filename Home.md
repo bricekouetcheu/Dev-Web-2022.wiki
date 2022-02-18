@@ -39,24 +39,16 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-{| class="wikitable"
-|+Planing
-!scope=col|Lundi
-!scope=col|Mardi
-!scope=col|Mercredi
-!scope=col|Jeudi
-!scope=col|Vendredi
-!scope=col|Samedi
-!scope=col|Dimanche
+{| class="wikitable center" style="width:100%;"
 |-
-| X  
-| o
-| X
-| o
-| o
-| o
-| X
+| style="width:120px;" | Imbert || du germanique ''im'' «immense» et ''berht'' «brillant».
+|-
+| Ingres || de l'ancien français ''haingre'' «maigre».
+|-
+| Irigoyen || du basque ''hiri'' «village» et ''goyen'' «élevé».
 |}
+
+
 # Outils utilisés
 
 ## Git 
