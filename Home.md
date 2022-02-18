@@ -50,11 +50,11 @@ dans l’esprit d’un dazibao.
 !scope=col|Dimanche
 |-
 |width="50%"| X
-| 
+| -
 | X
-|
-|
-|
+| -
+| -
+| -
 | X
 |}
 
