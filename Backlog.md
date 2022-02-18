@@ -21,6 +21,10 @@ Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail 
 - **US - 7** : `Confirmation compte` : En tant qu’administrateur, j’aimerais pouvoir accepter/refuser des comptes en attente d’inscription afin de contrôler les comptes.
 ## Importance : Moyenne
 - **US - 5** : `Commenter Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
+
+- **US - 14** : `Charte` :
+ En tant qu’Administrateur du site web, j'aimerais une charte, afin de que les utilisateurs respecte les condition d'utilisation du site web.
+
 ## Importance : Faible
 - **US - 6** : `Suppression commentaires` : En tant qu’administrateur, j’aimerais supprimer des commentaires afin de n’avoir que des commentaires dans le bon contexte.
 - **US - 8** : `Suppression compte` : En tant qu’administrateur, j’aimerais supprimer des comptes afin de ne garder que les comptes respectant les conditions d’utilisation.
