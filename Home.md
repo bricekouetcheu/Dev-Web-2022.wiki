@@ -47,7 +47,9 @@ dans l’esprit d’un dazibao.
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Le git-flow présente le système de branches suivant :
+
+
 
 ## Gestionnaire de tâches
 
