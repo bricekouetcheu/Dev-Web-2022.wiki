@@ -12,13 +12,13 @@
 
 # Contacts avec le client
 
-1. Organisation des interactions
+## 1. Organisation des interactions
 
 Les interactions avec le client se font de manière régulière il n'y a pas de date précisée pour chacune des réunions mais un compte-rendu sur les avancements du projet se fait régulièrement
 
 Les interactions se font par team, le client est invité à une réunion afin de discuter des different éléments du projet, ces interactions sont organisées selon les disponibilités du client.
 
-2. Compte-rendu des contacts avec le client
+## 2. Compte-rendu des contacts avec le client
 
 1. Lors de ce premier contact nous avont discuté avec le client afin de de connaitre ses besoin et sa vision du projet pour mieux comprendre  
 les objectif a atteindre et la finalité du projet. 
