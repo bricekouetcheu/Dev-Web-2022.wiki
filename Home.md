@@ -39,13 +39,13 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-{| class="wikitable center" style="width:100%;"
+{| class="wikitable"
+|+Tableau exemple
+!scope=col|titre A
+!scope=col|titre B
 |-
-| style="width:120px;" | Imbert || du germanique ''im'' «immense» et ''berht'' «brillant».
-|-
-| Ingres || de l'ancien français ''haingre'' «maigre».
-|-
-| Irigoyen || du basque ''hiri'' «village» et ''goyen'' «élevé».
+|width="50%"|AAAAAAAAAAAAAAAAAAAAA
+|BBB
 |}
 
 
