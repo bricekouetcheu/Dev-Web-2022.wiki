@@ -39,15 +39,11 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-{| class="wikitable"
-|+Tableau exemple
-!scope=col|titre A
-!scope=col|titre B
-|-
-|width="50%"|AAAAAAAAAAAAAAAAAAAAA
-|BBB
-|}
-
+| Date         | Eléments discutés     | Feedback du client |
+|--------------|-----------------------|--------------------|
+|              |                       |                    |
+|              |                       |                    |
+|              |                       |                    |
 
 # Outils utilisés
 
