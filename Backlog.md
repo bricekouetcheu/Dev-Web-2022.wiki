@@ -20,7 +20,7 @@ Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail 
 ## Importance : Moyenne
 - **US - 5** : `Commenter Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
 ## Importance : Faible
-- **US - 6** : `Suppression commentaires` : En tant qu’administrateur, j’aimerais supprimer des commentaires afin de n’avoir que des commentaires respectueux.
+- **US - 6** : `Suppression commentaires` : En tant qu’administrateur, j’aimerais supprimer des commentaires afin de n’avoir que des commentaires dans le bon contexte.
 - **US - 8** : `Suppression compte` : En tant qu’administrateur, j’aimerais supprimer des comptes afin de ne garder que les comptes respectant les conditions d’utilisation.
 - **US - 9** : `Evaluation des livres` : En tant qu'utilisateur du site web, j’aimerais pouvoir noter le livre afin de laisser une cote.
 - **US - 10** : `Utilité d'un commentaire` : En tant qu'utilisateur du site web, j’aimerais pouvoir signaler un commentaire de livre afin d’exprimer le fait que celui-ci nous a été utile.
