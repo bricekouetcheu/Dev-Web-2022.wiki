@@ -39,10 +39,24 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-Lundi | Mardi | Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
---- | ------------- | ---------- | -------------- 
-X |  | X | | | | | X
-
+{| class="wikitable"
+|+Planing
+!scope=col|Lundi
+!scope=col|Mardi
+!scope=col|Mercredi
+!scope=col|Jeudi
+!scope=col|Vendredi
+!scope=col|Samedi
+!scope=col|Dimanche
+|-
+|width="50%"| X
+| 
+| X
+|
+|
+|
+| X
+|}
 
 # Outils utilisés
 
