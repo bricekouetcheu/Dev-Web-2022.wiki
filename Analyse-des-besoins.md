@@ -24,8 +24,8 @@ Les interactions se font par team, le client est invité à une réunion afin de
 
 
 | Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-| 17/02/2022             | Le client nous a décrit sa vision du projet                      |           X         |
+|--------------|-----------------------|:------------------:|
+| 17/02/2022             | Le client nous a décrit sa vision du projet                      |          X         |
 |              |                       |                    |
 |              |                       |                    |
 
