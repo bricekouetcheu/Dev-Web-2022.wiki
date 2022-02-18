@@ -36,11 +36,10 @@ dans l’esprit d’un dazibao.
 * [Gestionnaire de tâches](https://github.com/bricekouetcheu/Dev-Web-2022/projects/1)
 * [Gestionnaire de temps](https://app.clockify.me/tracker)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+[Présentation de la manière dont votre groupe s'organise : réunions minimum une fois par semaine, ]
 
 
 # Outils utilisés
