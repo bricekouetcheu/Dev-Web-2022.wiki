@@ -19,11 +19,11 @@ dans l’esprit d’un dazibao.
 # Technologies choisies
 
 # Backend : 
-# node Js
-# Mongo DB
+* node Js
+* Mongo DB
 # Frontend : 
-## React Js
-## Bootstrap
+* React Js
+* Bootstrap
 
 ## Site du projet
 
