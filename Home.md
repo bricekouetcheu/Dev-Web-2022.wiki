@@ -53,7 +53,7 @@ Le git-flow présente le système de branches suivant :
 
 ## Gestionnaire de tâches
 
-On utilise 4 tableau : 
+On utilise 4 tableaux : 
 * Backlog : pour les US et TT 
 * In Progress : pour les taches en cours
 * Done coaching : pour tous se qui à été validé dans le coaching
