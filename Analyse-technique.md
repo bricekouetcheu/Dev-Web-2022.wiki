@@ -8,6 +8,8 @@
 
 **[Technologie choisie]**
 
+Mongo db = https://leblogducodeur.fr/pourquoi-utiliser-mongodb/#:~:text=Le%20gros%20avantage%20de%20MongoDB,qui%20g%C3%A8rent%20beaucoup%20de%20donn%C3%A9es.
+
 1. Justification du choix 
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
