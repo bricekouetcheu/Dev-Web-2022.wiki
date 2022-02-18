@@ -39,7 +39,7 @@ dans l’esprit d’un dazibao.
 
 # Organisation du groupe
 
-[1][2][3]
+lundi | mardi | mercredi
 
 
 # Outils utilisés
