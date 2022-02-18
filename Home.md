@@ -12,8 +12,9 @@ Montalto Logan | Logan-Montalto | [Lien US] | [Lien US]
 
 ## Description du projet
 
-Un libraire souhaiterait un espace où ses clients et clientes puissent commenter leurs lectures et en discuter,
+Un libraire souhaiterait un site web permettant à ses clients et clientes de commenter leurs lectures et en discuter,
 dans l’esprit d’un dazibao. 
+
 
 ## Technologies choisies
 
