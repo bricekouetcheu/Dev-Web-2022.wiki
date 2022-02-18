@@ -20,8 +20,8 @@ Les interactions se font par team, le client est invité à une réunion afin de
 
 ## 2. Compte-rendu des contacts avec le client
 
-* 1 Lors de ce premier contact nous avont discuté avec le client afin de de connaitre ses besoin et sa vision du projet pour mieux comprendre  
-les objectif a atteindre et la finalité du projet. 
+* 1 Lors de ce premier contact nous avons discuté avec le client afin de connaitre ses besoins et sa vision du projet pour mieux comprendre  
+les objectifs à atteindre et la finalité du projet. 
 
 
 | Date         | Eléments discutés     | Feedback du client |
