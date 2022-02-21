@@ -12,8 +12,11 @@ Montalto Logan | Logan-Montalto | [Lien US] | [Lien US]
 
 ## Description du projet
 
+Bernard Saintes est notre client, il est le gérant de la libraire la Louvière, ses clients et/ou autres personnes intéressés seront nos futurs utilisateurs.
+
 Un libraire souhaiterait un site web permettant à ses clients de commenter leurs lectures et en discuter,
 dans l’esprit d’un dazibao. 
+
 
 
 # Technologies choisies
