@@ -36,3 +36,6 @@ En tant qu'utilisateur du site web, j’aimerais trier les commentaires d’un l
 - **US - 14** : `Petit message` :
  En tant qu’administrateur du site web, j'aimerais envoyer un message privé au utilisateurs, afin de pouvoir discuter avec l'utilisateurs.
 
+- **US - 15** : `Mot-de-passe oublié` :
+ En tant qu'utilisateur du site web, j'aimerais un lien de redirection dans la page connexion afin de pouvoir récupérer mon mot-de-passe.
+
