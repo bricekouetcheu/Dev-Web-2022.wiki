@@ -49,7 +49,14 @@ Les interactions se font par team, le client est invité à une réunion afin de
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+# Inscription :
+![image](https://user-images.githubusercontent.com/63115818/154981474-0dd67eb7-baa8-4e70-a028-2eb4d0d47541.png)
+
+# Connexion :
+![image](https://user-images.githubusercontent.com/63115818/154981584-de19ce83-a160-4d96-b77e-5b6a3100c4cd.png)
+
+# Page d'acceuile :
+![image](https://user-images.githubusercontent.com/63115818/154981669-9c797d43-cba1-41bd-b73a-c67260c85b48.png)
 
 2. Design 
 
