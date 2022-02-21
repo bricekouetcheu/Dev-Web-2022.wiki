@@ -6,7 +6,7 @@
 
 2. Présentation du client et de son domaine d'activité
 
-le client est monsieur... qui possède une librairie dans la ville de ...
+le client est monsieur Bernard Saintes qui possède une librairie dans la ville de la Louvière
 
 3. Description du besoin
 
@@ -18,9 +18,9 @@ le client est monsieur... qui possède une librairie dans la ville de ...
 le client n'étant pas très Friant des réseaux sociaux, cette plateforme web lui garantira un contrôle total sur les ajouts de nouveaux utilisateurs et les messages que ces derniers sont autorisés a envoyer
 
 
-5. Contraint
+5. Contraintes
 
- l'application devra être réalisées selon une architecture bien définie a savoir: une partie frontend bien distincte ainsi qu'une partie backend. toutes les deux liées par une API
+L'application devra être réalisées selon une architecture bien définie a savoir: une partie frontend bien distincte ainsi qu'une partie backend. toutes les deux liées par une API
 
 # Contacts avec le client
 
