@@ -1,23 +1,26 @@
 # Description générale du projet
 
 1. Contexte
-###  Dans le cadre du cours de dev 3, il nous a été demandé de réaliser une application web répondant a un besoin spécifique par groupe de 4 étudiants.
 
-
+ Dans le cadre du cours de dev 3, il nous a été demandé de réaliser une application web répondant a un besoin spécifique par groupe de 4 étudiants.
 
 2. Présentation du client et de son domaine d'activité
-###  le client est monsieur... qui possède une librairie dans la ville de ...
+
+le client est monsieur... qui possède une librairie dans la ville de ...
 
 3. Description du besoin
- ### le client souhaiterais mettre en place une plateforme ou des visiteurs pourraient donner leurs avis sur des livres et pour échanger 
+
+ le client souhaiterais mettre en place une plateforme ou des visiteurs pourraient donner leurs avis sur des livres et pour échanger 
 
 
 4. Objectif / valeur ajoutée du projet pour le client
- ### le client n'étant pas très Friant des réseaux sociaux, cette plateforme web lui garantira un contrôle total sur les ajouts de nouveaux utilisateurs et les messages que ces derniers sont autorisés a envoyer
+
+le client n'étant pas très Friant des réseaux sociaux, cette plateforme web lui garantira un contrôle total sur les ajouts de nouveaux utilisateurs et les messages que ces derniers sont autorisés a envoyer
 
 
-5. Contraintes
- ### l'application devra être réalisées selon une architecture bien définie a savoir: une partie frontend bien distincte ainsi qu'une partie backend. toutes les deux liées par une API
+5. Contraint
+
+ l'application devra être réalisées selon une architecture bien définie a savoir: une partie frontend bien distincte ainsi qu'une partie backend. toutes les deux liées par une API
 
 # Contacts avec le client
 
