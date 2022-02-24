@@ -1,7 +1,7 @@
 [Liste des ressources consultées/utilisées dans le cadre de ce projet]
 
 ## Documentation choix Technologies Frontend : 
-- https://flatlogic.com/blog/bootstrap-vs-material-ui-which-one-to-use-for-the-next-web- app/#:~:text=Bootstrap%20is%20a%20powerful%20CSS,to%20create%20responsive%20web%20applications.&text=Material%20UI%20is%20a%20React,made%20according%20to%20Material%20guidelines.
+- https://flatlogic.com/blog/bootstrap-vs-material-ui-which-one-to-use-for-the-next-webapp/#:~:text=Bootstrap%20is%20a%20powerful%20CSS,to%20create%20responsive%20web%20applications.&text=Material%20UI%20is%20a%20React,made%20according%20to%20Material%20guidelines.
 - https://mobiskill.fr/blog/conseils-emploi-tech/bootstrap-vs-material-ui-quel-framework-choisir/
 - https://jelvix.com/blog/bootstrap-vs-material
 
