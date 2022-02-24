@@ -84,7 +84,7 @@ Nous avons choisi React car son implémentation dans des anciennes applications 
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-- Material-UI :
+### Material-UI :
 
 Material-UI est un projet open-source qui comprend des composants React qui implémentent la conception matérielle de Google.
 
@@ -93,7 +93,7 @@ Material UI permet de concevoir des applications qui s’ajustent parfaitement e
 Material UI est une bibliothèque de composants basée sur React. Ils peuvent s’utiliser indépendamment les uns des autres, et ils ne requièrent aucune autre librairie pour fonctionner. Ce qui la rend légère les applis qui sont basées sur lui se chargent rapidement et n’ont aucun souci de performance.
 
 
-- Bootstrap:
+### Bootstrap:
 
 Bootstrap est une bibliothèque orientée mobile, elle permet de proposer les contenus essentiels sur les petits supports, et une fois qu’on passe aux écrans larges de faire apparaître les contenus secondaires. Bootstrap dépend énormément de la bibliothèque Jquery et plusieurs de ces composants ne peuvent pas fonctionnés sans Jquery (popup, carousel,popover, etc).
 
