@@ -44,6 +44,17 @@ Django est un framework open-source pour les applications Web backend basé sur 
 * Un processus n'a pas la capacité de gérer plusieurs requêtes simultanément
 * Pas de convention
 
+# Node js 
+
+NodeJS est un environnement d'exécution permettant d'utiliser le JavaScript côté serveur.
+NodeJS a connu une croissance rapide au cours des dernières années. Cela est dû à la vaste liste de fonctionnalités qu’il offre :
+
+Facile: Easy-Node.js est assez facile à prendre en main. C’est un choix incontournable pour les débutants en développement web. Grâce à de nombreux tutoriels et à une vaste communauté, il est très facile de se lancer.
+Évolutif: Il offre une grande évolutivité aux applications. Node.js, étant single-thread, est capable de gérer un grand nombre de connexions simultanées avec un débit élevé.
+Backend solide: Node.js est écrit en C et C++, ce qui le rend rapide et ajoute des fonctionnalités comme le support réseau.
+Multi-plateforme: La prise en charge multi-plateforme vous permet de créer des sites web SaaS, des applications de bureau et même des applications mobiles, le tout en utilisant Node.js.
+Maintenable: Node.js est un choix facile pour les développeurs, car le frontend et le backend peuvent être gérés avec JavaScript comme un seul langage.
+
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
 
 Exemples de ce qu'il ne faut pas faire : 
