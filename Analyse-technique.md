@@ -98,8 +98,7 @@ Material UI est une bibliothèque de composants basée sur React. Ils peuvent s�
 Bootstrap est une bibliothèque orientée mobile, elle permet de proposer les contenus essentiels sur les petits supports, et une fois qu’on passe aux écrans larges de faire apparaître les contenus secondaires. Bootstrap dépend énormément de la bibliothèque Jquery et plusieurs de ces composants ne peuvent pas fonctionnés sans Jquery (popup, carousel,popover, etc).
 
 #### Avantages:
-Grande vitesse de développement
-Bootstrap fournit des blocs de code entièrement préparés qui permettent d’être rapidement opérationnel. Par conséquent, pas besoin de commencer à coder à partir de zéro.
+Grande vitesse de développement: Bootstrap fournit des blocs de code entièrement préparés qui permettent d’être rapidement opérationnel. Par conséquent, pas besoin de commencer à coder à partir de zéro.
 Bootstrap propose également des thèmes, des modèles et d’autres outils prêts à l’emploi qui peuvent être téléchargés et personnalisés selon ses spécifications, ce qui permet de créer un beau site Web aussi rapidement et efficacement que possible.
 Bootstrap dispose aussi d’une pléthore d’outils sur son site officiel et est largement soutenu par la communauté des développeurs.
 
