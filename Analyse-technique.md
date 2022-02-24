@@ -102,6 +102,9 @@ Grande vitesse de développement: Bootstrap fournit des blocs de code entièreme
 Bootstrap propose également des thèmes, des modèles et d’autres outils prêts à l’emploi qui peuvent être téléchargés et personnalisés selon ses spécifications, ce qui permet de créer un beau site Web aussi rapidement et efficacement que possible.
 Bootstrap dispose aussi d’une pléthore d’outils sur son site officiel et est largement soutenu par la communauté des développeurs.
 
+#### Désavantage: 
+Etant donné que Bootstrap est un framework populaire beaucoup de sites sous Bootstrap se ressemblent.
+
 ### Conclusion:
 Nous avons choisi Bootstrap car l’objectif est de créer un site Web simple mais professionnel et hautement responsive le plus rapidement possible.
 
