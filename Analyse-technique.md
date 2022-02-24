@@ -49,7 +49,7 @@ Django est un framework open-source pour les applications Web backend basé sur 
 NodeJS est un environnement d'exécution permettant d'utiliser le JavaScript côté serveur.
 NodeJS a connu une croissance rapide au cours des dernières années. Cela est dû à la vaste liste de fonctionnalités qu’il offre :
 
-- Facile: Easy-Node.js est assez facile à prendre en main. C’est un choix incontournable pour les débutants en développement web. Grâce à de nombreux tutoriels et à une vaste communauté, il est très facile de se lancer.
+- Facile: NodeJS est assez facile à prendre en main. C’est un choix incontournable pour les débutants en développement web. Grâce à de nombreux tutoriels et à une vaste communauté, il est très facile de se lancer.
 
 - Évolutif: Il offre une grande évolutivité aux applications. Node.js, étant single-thread, est capable de gérer un grand nombre de connexions simultanées avec un débit élevé.
 
