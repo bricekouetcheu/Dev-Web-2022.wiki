@@ -1,6 +1,8 @@
 # Architecture 
 
-[Schéma représentant l'architecture de l'application Web]
+Schéma représentant l'architecture de l'application Web :
+
+![image](https://user-images.githubusercontent.com/63115818/155528215-8305128b-3e96-4371-bfb5-67247774b961.png)
 
 [Explication textuelle du schéma]
 
