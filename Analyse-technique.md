@@ -55,7 +55,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 ## Technologies choisies : React JS et Bootstrap
 
-1. Justification du choix du framework JS
+## 1. Justification du choix du framework JS
 
 ## React :
 
@@ -82,16 +82,16 @@ Le principal avantage du Framework VueJs c’est qu’il est facile à utiliser,
 ### Conclusion:
 Nous avons choisi React car son implémentation dans des anciennes applications reste très simple et pour les applications mobiles performantes et professionnelles le React Native reste meilleur par rapport à Angular et VueJs.
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-3. Organisation du code
+## 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
-4. Apparence
+## 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
-5.  Fonctionnement
+## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
