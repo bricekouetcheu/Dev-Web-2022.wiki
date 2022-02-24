@@ -8,9 +8,8 @@ Schéma représentant l'architecture de l'application Web :
 
 # Backend
 
-**[Technologie choisie]**
+## Technologie choisie : Node JS
 
-Mongo db = https://leblogducodeur.fr/pourquoi-utiliser-mongodb/#:~:text=Le%20gros%20avantage%20de%20MongoDB,qui%20g%C3%A8rent%20beaucoup%20de%20donn%C3%A9es.
 
 ## 1. Justification du choix 
 
@@ -78,7 +77,9 @@ NodeJS a connu une croissance rapide au cours des dernières années. Cela est d
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : Technologie choisie : Mongo DB
+
+LIEN DE DOC : Mongo db = https://leblogducodeur.fr/pourquoi-utiliser-mongodb/#:~:text=Le%20gros%20avantage%20de%20MongoDB,qui%20g%C3%A8rent%20beaucoup%20de%20donn%C3%A9es.
 
 ## 1. Justification du choix 
 
