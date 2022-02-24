@@ -74,7 +74,7 @@ Nous avons choisi React car son implémentation dans des anciennes applications 
 
 # Frontend 
 
-#Technologies choisies : React JS et Bootstrap
+## Technologies choisies : React JS et Bootstrap
 
 1. Justification du choix du framework JS
 
