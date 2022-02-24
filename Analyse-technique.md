@@ -55,7 +55,7 @@ NodeJS a connu une croissance rapide au cours des dernières années. Cela est d
 
 - Backend solide: Node.js est écrit en C et C++, ce qui le rend rapide et ajoute des fonctionnalités comme le support réseau.
 
-- Multi-plateforme: La prise en charge multi-plateforme vous permet de créer des sites web SaaS ( Le Software as a Service ), des applications de bureau et même des applications mobiles, le tout en utilisant Node.js.
+- Multi-plateforme: La prise en charge multi-plateforme vous permet de créer des sites web SaaS (Software as a Service), des applications de bureau et même des applications mobiles, le tout en utilisant Node.js.
 
 - Maintenable: Node.js est un choix facile pour les développeurs, car le frontend et le backend peuvent être gérés avec JavaScript comme un seul langage.
 
