@@ -43,7 +43,6 @@ Django est un framework open-source pour les applications Web backend basé sur 
 
 * Un processus n'a pas la capacité de gérer plusieurs requêtes simultanément
 * Pas de convention
-* 
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
 
