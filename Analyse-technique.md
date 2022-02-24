@@ -58,6 +58,8 @@ NodeJS a connu une croissance rapide au cours des dernières années. Cela est d
 
 - Maintenable: Node.js est un choix facile pour les développeurs, car le frontend et le backend peuvent être gérés avec JavaScript comme un seul langage.
 
+- Grace à sa conception asynchrone NodeJS permet d'éviter les attentes et d'ainsi lancer plusieurs requêtes en parallèles.
+
 ## 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
