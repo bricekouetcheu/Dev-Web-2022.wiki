@@ -14,6 +14,28 @@ Mongo db = https://leblogducodeur.fr/pourquoi-utiliser-mongodb/#:~:text=Le%20gro
 
 1. Justification du choix 
 
+# Symfony : 
+
+puissant framework PHP, il offre une grande flexibilité.
+
+* une grande communauté derrière, de la documentation forum etc..
+
+* Facile pour les tests et débogage, grâce a un outil de Symfony qui apporte toutes les informations nécessaires, avec des détails précis.
+
+* Bonne sécurité
+
+* Symfony répond parfaitement pour la création d'un site, utilisation des webservices, API
+à faire comparatif
+
+# Django : 
+
+Django est un framework open-source pour les applications Web backend basé sur Python - l'un des meilleurs langages de développement Web. Ses principaux objectifs sont la simplicité, la flexibilité, la fiabilité et l'évolutivité. Django a son propre système de dénomination pour toutes les fonctions.
+
+* langage python
+* Accélère le développement d’applications Web personnalisées
+* Prend en charge le modèle MVC
+
+
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
 
 Exemples de ce qu'il ne faut pas faire : 
