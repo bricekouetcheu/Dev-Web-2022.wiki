@@ -58,6 +58,7 @@ Exemples de ce qu'il ne faut pas faire :
 1. Justification du choix du framework JS
 
 React :
+
 React est une bibliothèque JavaScript libre développée par Facebook depuis 2013. Le but principal de cette bibliothèque est de faciliter la création d'application web monopage, via la création de composants dépendant d'un état et générant une page HTML à chaque changement d'état.
 
 Avantages:
@@ -70,7 +71,9 @@ une grosse communauté derrière en cas d'aide
 Inconvénients:
 Très peu de documentation officielle
 Malgré la légèreté de la syntaxe, React requiert une connaissance approfondie pour intégrer l’interface utilisateur au framework MVC.
+
 Comparatif:
+
 Angular:
 Angular offre un framework officiel de JavaScript et ne documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement mais il est impossibilité de changer de framework en cours de route : une application doit être développée en Angular du début à la fin on peut noter aussi des problèmes de migration d’une version à une autre.
 
