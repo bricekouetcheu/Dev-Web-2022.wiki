@@ -84,6 +84,28 @@ Nous avons choisi React car son implémentation dans des anciennes applications 
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
+- Material-UI :
+
+Material-UI est un projet open-source qui comprend des composants React qui implémentent la conception matérielle de Google.
+
+####Avantages:
+Material UI permet de concevoir des applications qui s’ajustent parfaitement et automatiquement à n’importe quels devices.
+Material UI est une bibliothèque de composants basée sur React. Ils peuvent s’utiliser indépendamment les uns des autres, et ils ne requièrent aucune autre librairie pour fonctionner. Ce qui la rend légère les applis qui sont basées sur lui se chargent rapidement et n’ont aucun souci de performance.
+
+
+- Bootstrap:
+
+Bootstrap est une bibliothèque orientée mobile, elle permet de proposer les contenus essentiels sur les petits supports, et une fois qu’on passe aux écrans larges de faire apparaître les contenus secondaires. Bootstrap dépend énormément de la bibliothèque Jquery et plusieurs de ces composants ne peuvent pas fonctionnés sans Jquery (popup, carousel,popover, etc).
+
+####Avantages:
+Grande vitesse de développement
+Bootstrap fournit des blocs de code entièrement préparés qui permettent d’être rapidement opérationnel. Par conséquent, pas besoin de commencer à coder à partir de zéro.
+Bootstrap propose également des thèmes, des modèles et d’autres outils prêts à l’emploi qui peuvent être téléchargés et personnalisés selon ses spécifications, ce qui permet de créer un beau site Web aussi rapidement et efficacement que possible.
+Bootstrap dispose aussi d’une pléthore d’outils sur son site officiel et est largement soutenu par la communauté des développeurs.
+
+### Conclusion:
+Nous avons choisi Bootstrap car l’objectif est de créer un site Web simple mais professionnel et hautement responsive le plus rapidement possible.
+
 ## 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
