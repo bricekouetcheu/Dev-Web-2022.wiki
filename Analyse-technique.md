@@ -14,7 +14,7 @@ Mongo db = https://leblogducodeur.fr/pourquoi-utiliser-mongodb/#:~:text=Le%20gro
 
 1. Justification du choix 
 
-# Symfony : 
+## Symfony : 
 
 puissant framework PHP, il offre une grande flexibilité.
 
@@ -27,7 +27,7 @@ puissant framework PHP, il offre une grande flexibilité.
 * Symfony répond parfaitement pour la création d'un site, utilisation des webservices, API
 à faire comparatif
 
-# Django : 
+##  Django : 
 
 Django est un framework open-source pour les applications Web backend basé sur Python - l'un des meilleurs langages de développement Web. Ses principaux objectifs sont la simplicité, la flexibilité, la fiabilité et l'évolutivité. Django a son propre système de dénomination pour toutes les fonctions.
 
@@ -44,7 +44,7 @@ Django est un framework open-source pour les applications Web backend basé sur 
 * Un processus n'a pas la capacité de gérer plusieurs requêtes simultanément
 * Pas de convention
 
-# Node js 
+##  Node js 
 
 NodeJS est un environnement d'exécution permettant d'utiliser le JavaScript côté serveur.
 NodeJS a connu une croissance rapide au cours des dernières années. Cela est dû à la vaste liste de fonctionnalités qu’il offre :
