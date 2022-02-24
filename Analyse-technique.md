@@ -43,7 +43,7 @@ Django est un framework open-source pour les applications Web backend basé sur 
 * Un processus n'a pas la capacité de gérer plusieurs requêtes simultanément
 * Pas de convention
 
-##  Node js 
+## Node js 
 
 NodeJS est un environnement d'exécution permettant d'utiliser le JavaScript côté serveur.
 NodeJS a connu une croissance rapide au cours des dernières années. Cela est dû à la vaste liste de fonctionnalités qu’il offre :
@@ -58,7 +58,11 @@ NodeJS a connu une croissance rapide au cours des dernières années. Cela est d
 
 - Maintenable: Node.js est un choix facile pour les développeurs, car le frontend et le backend peuvent être gérés avec JavaScript comme un seul langage.
 
-- Grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles(asynchrone).
+- Grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles (asynchrone).
+
+##  Choix
+Nous avons décidé d'utiliser NodeJS car il permet de gérer le frontend et le backend avec Javascript (fullStack).
+De plus, NodeJs permet le traitement de nombreuses requêtes simultanée et les gères très efficacement grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles.
 
 ## 2. Organisation du code
 
