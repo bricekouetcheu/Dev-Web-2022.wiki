@@ -1,3 +1,12 @@
+#Instalation
+
+node -v
+npm -v
+npx create-react-app "nom du projet"
+cd "nom du projet"
+code .
+npm i -s react-dom react-router-dom node-sass@4.14.1
+
 # Qualité du code
 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
