@@ -60,8 +60,20 @@ NodeJS a connu une croissance rapide au cours des dernières années. Cela est d
 
 - Grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles (asynchrone).
 
+## Express js
+
+Express.js est un framework basé sur Node js. il est utilisé pour créer des API (interface de programmation d'applications) et des applications mobiles. Il prend en charge les détails essentiels du backend tels que les sessions, le traitement des erreurs et le routage.
+Il y a plusieurs raisons pour lesquelles Express.js est idéal pour le développement d'application
+
+-Express.js est un logiciel libre et gratuit. Les utilisateurs ont la garantie que le cadre est régulièrement révisé et mis à jour.
+-permet de mettre en place des middlewares pour répondre aux requêtes HTTP
+- il definit une table de routage utilisée pour effectuer differentes actions en fonction de la méthode HTTP et de l'URL
+-permet de restituer dynamiquement des pages HTML en fonction de la transmission d'arguments aux modèles.
+
+
+
 ##  Choix
-Nous avons décidé d'utiliser NodeJS car il permet de gérer le frontend et le backend avec Javascript (fullStack).
+Nous avons décidé d'utiliser NodeJS comme environnement de developpement et express JS comme Framework car il permet de gérer le frontend et le backend avec Javascript (fullStack).
 De plus, NodeJs permet le traitement de nombreuses requêtes simultanée et les gères très efficacement grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles.
 
 ## 2. Organisation du code
@@ -124,7 +136,7 @@ Angular offre un framework officiel de JavaScript et ne documentation très éto
 Le principal avantage du Framework VueJs c’est qu’il est facile à utiliser, la performance est aussi l’un des avantages les plus importants de VueJs puisqu’il est plus performant qu’Angular et React mais pour les applications mobiles l’utilisation du Vue Native reste méconnue et ça lui nécessite encore beaucoup d’améliorations.
 
 ### Conclusion:
-Nous avons choisi React car son implémentation dans des anciennes applications reste très simple et pour les applications mobiles performantes et professionnelles le React Native reste meilleur par rapport à Angular et VueJs.
+Nous avons choisi React Js car son implémentation dans des anciennes applications reste très simple et pour les applications mobiles performantes et professionnelles le React Native reste meilleur par rapport à Angular et VueJs.
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
