@@ -63,12 +63,17 @@ NodeJS a connu une croissance rapide au cours des dernières années. Cela est d
 ## Express js
 
 Express.js est un framework basé sur Node js. il est utilisé pour créer des API (interface de programmation d'applications) et des applications mobiles. Il prend en charge les détails essentiels du backend tels que les sessions, le traitement des erreurs et le routage.
+
+
 Il y a plusieurs raisons pour lesquelles Express.js est idéal pour le développement d'application
 
--Express.js est un logiciel libre et gratuit. Les utilisateurs ont la garantie que le cadre est régulièrement révisé et mis à jour.
--permet de mettre en place des middlewares pour répondre aux requêtes HTTP
+- Express.js est un logiciel libre et gratuit. Les utilisateurs ont la garantie que le cadre est régulièrement révisé et mis à jour.
+
+- permet de mettre en place des middlewares pour répondre aux requêtes HTTP.7
+
 - il definit une table de routage utilisée pour effectuer differentes actions en fonction de la méthode HTTP et de l'URL
--permet de restituer dynamiquement des pages HTML en fonction de la transmission d'arguments aux modèles.
+
+- permet de restituer dynamiquement des pages HTML en fonction de la transmission d'arguments aux modèles.
 
 
 
