@@ -127,6 +127,15 @@ Multi-plateforme ( Windows, Mac, Linux, etc ...) |
 
 MongoDB est un système de base de donnée orienté objet, dynamique, stable, scalable et sans SQL. Les objets sont stockés sous format JSON dans des documents séparés. Au lieu de stocker les données sous format de tables avec des valeurs, on utilise une hierarchie et un système d’objet JSON pour créer un système plus adaptatif.
 
+Avantages | Désavantages
+--------- | ------------
+Peut gérer des systèmes de données complexes. | Ne fonctionne pas avec un système de tables
+Un système de gestion en JSON |
+Excellente performances |
+
+##  Choix 
+Nous avons décidé d'utiliser Mongo DB car nous utilisons Node et Expresse qui sont très souvent associé à MongoDB. MongoDB est le plus populaire des systèmes de gestion de bases de données de type "orienté document", dont le langage de commande natif est JavaScript de plus Leur combinaison permet de réduire sensiblement le nombre de langages mobilisés dans le projet.
+
 ## 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
