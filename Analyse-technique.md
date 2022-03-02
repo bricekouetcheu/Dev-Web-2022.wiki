@@ -102,9 +102,19 @@ De plus, NodeJs permet le traitement de nombreuses requêtes simultanée et les 
 
 # Base de données : Technologie choisie : Mongo DB
 
-LIEN DE DOC : Mongo db = https://leblogducodeur.fr/pourquoi-utiliser-mongodb/#:~:text=Le%20gros%20avantage%20de%20MongoDB,qui%20g%C3%A8rent%20beaucoup%20de%20donn%C3%A9es.
-
 ## 1. Justification du choix 
+
+## Maria DB
+
+MariaDB, un nouveau logiciel créé à partir du code source de MySQL est l’un des systèmes de gestion de bases de données relationnelles SQL (Structured Query Language) open-source les plus populaires, conçu par les développeurs originaux de MySQL. Il est conçu pour la rapidité, la fiabilité et la facilité d’utilisation.
+
+## MySql
+
+Le système MySQL est très similaire à MariaDB, c'est à dire un système de base de données relationnel utilisant le langage SQL afin d'ajouter, modifier et supprimer des données. Il est distribué sous la licence GLP et sous une licence propriétaire.
+
+## MongoDB
+
+MongoDB est un système de base de donnée orienté objet, dynamique, stable, scalable et sans SQL. Les objets sont stockés sous format JSON dans des documents séparés. Au lieu de stocker les données sous format de tables avec des valeurs, on utilise une hierarchie et un système d’objet JSON pour créer un système plus adaptatif.
 
 ## 2. Diagrammes
 
