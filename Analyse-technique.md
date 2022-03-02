@@ -108,6 +108,10 @@ De plus, NodeJs permet le traitement de nombreuses requêtes simultanée et les 
 
 MariaDB, un nouveau logiciel créé à partir du code source de MySQL est l’un des systèmes de gestion de bases de données relationnelles SQL (Structured Query Language) open-source les plus populaires, conçu par les développeurs originaux de MySQL. Il est conçu pour la rapidité, la fiabilité et la facilité d’utilisation.
 
+Avantages | Désavantages
+--------- | ------------
+Mises à jour fréquentes          |Pas totalement compatible avec MySQL
+
 ## MySql
 
 Le système MySQL est très similaire à MariaDB, c'est à dire un système de base de données relationnel utilisant le langage SQL afin d'ajouter, modifier et supprimer des données. Il est distribué sous la licence GLP et sous une licence propriétaire.
