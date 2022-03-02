@@ -6,6 +6,8 @@
 - https://jelvix.com/blog/bootstrap-vs-material
 
 ## Documentation choix Technologies Backend : 
+- https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb
+
 - mongodb: https://leblogducodeur.fr/pourquoiutilisermongodb/#:~:text=Le%20gros%20avantage%20de%20MongoDB,qui%20g%C3%A8rent%20beaucoup%20de%20donn%C3%A9es
 
 - schéma projet :
