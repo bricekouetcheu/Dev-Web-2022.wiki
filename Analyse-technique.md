@@ -134,7 +134,7 @@ Un système de gestion en JSON |
 Excellente performances |
 
 ##  Choix 
-Nous avons décidé d'utiliser Mongo DB car nous utilisons Node et Expresse qui sont très souvent associé à MongoDB. MongoDB est le plus populaire des systèmes de gestion de bases de données de type "orienté document", dont le langage de commande natif est JavaScript de plus Leur combinaison permet de réduire sensiblement le nombre de langages mobilisés dans le projet.
+Nous avons décidé d'utiliser Mongo DB car nous utilisons Node et Expresse qui sont très souvent associé à MongoDB. MongoDB est le plus populaire des systèmes de gestion de bases de données de type "orienté document", dont le langage de commande natif est JavaScript de plus leurs combinaisons permet de réduire sensiblement le nombre de langages mobilisés dans le projet.
 
 ## 2. Diagrammes
 
