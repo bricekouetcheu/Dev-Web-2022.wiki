@@ -110,11 +110,18 @@ MariaDB, un nouveau logiciel créé à partir du code source de MySQL est l’un
 
 Avantages | Désavantages
 --------- | ------------
-Mises à jour fréquentes          |Pas totalement compatible avec MySQL
+Mises à jour fréquentes          |Certaines fonctionnalités qui ne sont disponibles que dans l’édition MySQL Enterprise sont absentes de MariaDB.
+MariaDB est rétrocompatible, ce qui signifie que sa dernière version est compatible avec les anciennes versions. | 
 
 ## MySql
 
 Le système MySQL est très similaire à MariaDB, c'est à dire un système de base de données relationnel utilisant le langage SQL afin d'ajouter, modifier et supprimer des données. Il est distribué sous la licence GLP et sous une licence propriétaire.
+
+Avantages | Désavantages
+--------- | ------------
+Base de données relationnelle | MySQL n’est pas adapté à la gestion des données de grande taille
+MySQL offre une excellente compatibilité.|
+Multi-plateforme ( Windows, Mac, Linux, etc ...) |
 
 ## MongoDB
 
