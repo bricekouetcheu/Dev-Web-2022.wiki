@@ -43,7 +43,7 @@ Les interactions se font par team, le client est invité à une réunion afin de
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/bricekouetcheu/Dev-Web-2022/wiki/Backlog)
 
 # Conception de l'UI
 
