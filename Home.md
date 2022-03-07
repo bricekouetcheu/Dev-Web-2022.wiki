@@ -64,5 +64,10 @@ On utilise 4 tableaux :
 
 ## Autres outils
 
-* Git kraken
-* Discord
+* Git kraken:
+Gitkraken Git GUI est un client graphique multi-plateforme puissant et intuitif qui simplifie amplement l'utilisation de Git. 
+Git kraken nous permet de manière très simple de pratiquement tout faire sans une seule ligne de commande à taper.
+
+* Discord:
+Discord est un logiciel propriétaire gratuit de VoIP et de messagerie instantanée.
+Nous utilisons ce logiciel afin d'effectuer nos réunions et discuter du projet.
