@@ -7,8 +7,8 @@ un contrôle total sur les ajouts de nouveaux utilisateurs et les messages que c
 
 Fonctionnalités disponible:
 
--* inscription 
-*- connexion
+- inscription 
+- connexion
 - effectuer une recherche de livre
 - commenter un livre
 - évaluer un livre 
