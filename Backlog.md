@@ -16,7 +16,7 @@ Fonctionnalités disponible:
 - signaler un commentaire
 - trier les commentaire
 
-Exemple de Persona :
+Exemple de Personas :
 
 ![image](https://user-images.githubusercontent.com/63115818/157671608-c29d1d0d-db3b-442e-861a-9cbe98c4e511.png)
 
