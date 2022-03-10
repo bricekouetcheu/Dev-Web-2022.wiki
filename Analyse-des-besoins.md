@@ -22,13 +22,24 @@ le client n'étant pas très Friant des réseaux sociaux, cette plateforme web l
 
 L'application devra être réalisées selon une architecture bien définie a savoir: une partie frontend bien distincte ainsi qu'une partie backend. toutes les deux liées par une API
 
+Le client avait l'ambition d'avoir les mêmes livre, images et information général sur les livres que le site Librel, malheureusement l'API de Librel n'est pas disponible
+
+la manipulation d'une API externe pour les livres sera une découverte pour nous, il faudra bien la comprendre et la manipuler
+
+React ou node JS ainsi que bootstrap sont des nouvelles technologies pour tout le groupe, nous avons des connaissances en javascript, html et css
+
+Travailler pour un vrai client pour la première fois nous mets dans des conditions réels et nous avons plus de pression, stress, mettre le site en ligne qui sera vu de tout public
+
+
+
+
 # Contacts avec le client
 
 ## 1. Organisation des interactions
 
 Les interactions avec le client se font de manière régulière il n'y a pas de date précisée pour chacune des réunions mais un compte-rendu sur les avancements du projet se fait régulièrement
 
-Les interactions se font par team, le client est invité à une réunion afin de discuter des different éléments du projet, ces interactions sont organisées selon les disponibilités du client.
+Les interactions se font par team, le client est invité à une réunion afin de discuter des differents éléments du projet, ces interactions sont organisées selon les disponibilités du client.
 
 ## 2. Compte-rendu des contacts avec le client
 
