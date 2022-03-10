@@ -49,10 +49,11 @@ Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail 
 
 - **US - 8** : `Charte` :
  En tant qu’Administrateur du site web, j'aimerais une charte, afin que les utilisateurs respecte les condition d'utilisation du site web.
-
-## Importance : Faible
 - **US - 9** : `Suppression commentaires` : En tant qu’administrateur, j’aimerais supprimer des commentaires afin de n’avoir que des commentaires dans le bon contexte.
 - **US - 10** : `Suppression compte` : En tant qu’administrateur, j’aimerais supprimer des comptes afin de ne garder que les comptes respectant les conditions d’utilisation.
+
+## Importance : Faible
+
 - **US - 11** : `Evaluation des livres` : En tant qu'utilisateur du site web, j’aimerais pouvoir noter le livre afin de laisser une cote.
 - **US - 12** : `Utilité d'un commentaire` : En tant qu'utilisateur du site web, j’aimerais pouvoir signaler un commentaire de livre afin d’exprimer le fait que celui-ci nous a été utile.
 - **US - 13** : `Tri des commentaires` :
