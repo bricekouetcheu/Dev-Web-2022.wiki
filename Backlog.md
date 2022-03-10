@@ -27,22 +27,22 @@ Exemple de Personas :
 # User Stories
 ## Importance : Très élevée
 
-- **US - 3** : `Page d'accueil` :
+- **US - 1** : `Page d'accueil` :
  En tant qu’utilisateur du site web, j'aimerais une page d'accueil, afin de voir les fonctionnalités essentielles du site web.
 
-- **US - 4** : `Catégorie` :
+- **US - 2** : `Catégorie` :
  En tant qu’utilisateur du site web, j'aimerais plusieurs onglets, afin de voir les différentes catégories.
 
-- **US - 5** : `Recherche Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir chercher le livre de mon choix afin de voir les fonctionnalités disponibles sur le livre sélectionné.
+- **US - 3** : `Recherche Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir chercher le livre de mon choix afin de voir les fonctionnalités disponibles sur le livre sélectionné.
 
 ## Importance : Élevée
 
-- **US - 7** : `Commenter Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
-- **US - 6** : `Confirmation compte` : En tant qu’administrateur, j’aimerais pouvoir accepter/refuser des comptes en attente d’inscription afin de 
+- **US - 4** : `Commenter Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
+- **US - 5** : `Confirmation compte` : En tant qu’administrateur, j’aimerais pouvoir accepter/refuser des comptes en attente d’inscription afin de 
 contrôler les comptes.
-- **US - 1** : `Connexion` : En tant qu’utilisateur du site web, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin d’utiliser les fonctionnalités du site web.
+- **US - 6** : `Connexion` : En tant qu’utilisateur du site web, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin d’utiliser les fonctionnalités du site web.
 Le formulaire de connexion contiendra des champs : adresse mail et mot de passe
-- **US - 2** : `Inscription` : En tant qu’utilisateur du site web, j'aimerais un formulaire d’inscription, afin d’utiliser les fonctionnalités du site web.
+- **US - 7** : `Inscription` : En tant qu’utilisateur du site web, j'aimerais un formulaire d’inscription, afin d’utiliser les fonctionnalités du site web.
 Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail unique, et mot de passe.
 
 ## Importance : Moyenne
