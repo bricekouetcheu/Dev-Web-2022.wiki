@@ -33,8 +33,11 @@ Exemple de Personas :
 - **US - 4** : `Catégorie` :
  En tant qu’utilisateur du site web, j'aimerais plusieurs onglets, afin de voir les différentes catégories.
 
-## Importance : Élevée
 - **US - 5** : `Recherche Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir chercher le livre de mon choix afin de voir les fonctionnalités disponibles sur le livre sélectionné.
+
+## Importance : Élevée
+
+- **US - 7** : `Commenter Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
 - **US - 6** : `Confirmation compte` : En tant qu’administrateur, j’aimerais pouvoir accepter/refuser des comptes en attente d’inscription afin de 
 contrôler les comptes.
 - **US - 1** : `Connexion` : En tant qu’utilisateur du site web, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin d’utiliser les fonctionnalités du site web.
@@ -43,7 +46,6 @@ Le formulaire de connexion contiendra des champs : adresse mail et mot de passe
 Le formulaire d'inscription contiendra des champs :  nom, prénom, adresse mail unique, et mot de passe.
 
 ## Importance : Moyenne
-- **US - 7** : `Commenter Livre` : En tant qu’utilisateur du site web, j'aimerais pouvoir commenter le livre sélectionné afin d’en discuter.
 
 - **US - 8** : `Charte` :
  En tant qu’Administrateur du site web, j'aimerais une charte, afin que les utilisateurs respecte les condition d'utilisation du site web.
