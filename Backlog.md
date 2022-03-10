@@ -1,7 +1,7 @@
 # Liste des utilisateurs
 
 * Administrateur : Monsieur Bernard Saintes, libraire passionné par les livres. Possède des fonctionnalités supplémentaires telles que:
-un contrôle total sur les ajouts de nouveaux utilisateurs et les messages que ces derniers sont autorisés a envoyer ainsi la possibilité d'envoyer un message privé a un utilisateur.
+un contrôle total sur les ajouts de nouveaux utilisateurs et les messages que ces derniers sont autorisés à envoyer ainsi la possibilité d'envoyer un message privé à un utilisateur.
 
 * Utilisateur : Les utilisateurs du site sont principalement des clients de Monsieur Bernard mais toute personne souhaitant commenter, discuter d'un livre ou bien tout simplement lire les commentaires déjà existant sur le site est le bienvenu qu'ils soient clients ou pas.
 
