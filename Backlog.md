@@ -18,6 +18,9 @@ Fonctionnalités disponible:
 
 Exemple de Persona :
 
+![image](https://user-images.githubusercontent.com/63115818/157671608-c29d1d0d-db3b-442e-861a-9cbe98c4e511.png)
+
+
 # User Stories
 ## Importance : Très élevée
 
