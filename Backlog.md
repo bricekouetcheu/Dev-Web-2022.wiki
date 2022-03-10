@@ -22,7 +22,7 @@ Exemple de Persona :
 
 ![Capture d’écran 2022-03-10 143905](https://user-images.githubusercontent.com/64018717/157673372-46908c83-541b-4040-b99c-5fbe58d4d70d.png)
 
-
+![image](https://user-images.githubusercontent.com/63115818/157673709-00aa5045-1521-47e8-89fa-ee2f49f56325.png)
 
 # User Stories
 ## Importance : Très élevée
