@@ -5,8 +5,8 @@ un contrôle total sur les ajouts de nouveaux utilisateurs et les messages que c
 
 * Utilisateur : Les utilisateurs du site sont principalement des clients de Monsieur Bernard mais toute personne souhaitant commenter, discuter d'un livre ou bien tout simplement lire les commentaires déjà existant sur le site est le bienvenu qu'ils soient clients ou pas.
 Fonctionnalités disponible:
-- inscription 
-- connexion
+-* inscription 
+*- connexion
 - effectuer une recherche de livre
 - commenter un livre
 - évaluer un livre 
