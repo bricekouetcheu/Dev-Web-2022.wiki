@@ -20,7 +20,7 @@ Exemple de Persona :
 
 ![image](https://user-images.githubusercontent.com/63115818/157671608-c29d1d0d-db3b-442e-861a-9cbe98c4e511.png)
 
-![Capture d’écran 2022-03-10 143905](https://user-images.githubusercontent.com/64018717/157673372-46908c83-541b-4040-b99c-5fbe58d4d70d.png)
+![Capture d’écran 2022-03-10 144356](https://user-images.githubusercontent.com/64018717/157674270-a806c460-ec58-4e79-aa28-a5467528296f.png)
 
 ![image](https://user-images.githubusercontent.com/63115818/157673709-00aa5045-1521-47e8-89fa-ee2f49f56325.png)
 
