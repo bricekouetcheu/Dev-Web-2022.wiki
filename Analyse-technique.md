@@ -201,7 +201,8 @@ Nous avons choisi Bootstrap car l’objectif est de créer un site Web simple ma
 
 ## 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+![image](https://user-images.githubusercontent.com/63115818/158071340-589cf79f-3206-4678-ab8c-79e94d2ba7ed.png)
+
 
 ## 4. Apparence
 
