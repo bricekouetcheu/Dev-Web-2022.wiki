@@ -138,8 +138,7 @@ Nous avons décidé d'utiliser Mongo DB car nous utilisons Node JS qui est très
 
 ## 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://user-images.githubusercontent.com/63115818/158071722-1fc58e69-1c77-4ae2-9350-2832bcc6c386.png)
 
 
 # Frontend 
