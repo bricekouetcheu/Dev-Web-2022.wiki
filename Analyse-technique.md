@@ -2,7 +2,7 @@
 
 Schéma représentant l'architecture de l'application Web :
 
-![image](https://user-images.githubusercontent.com/63115818/155528215-8305128b-3e96-4371-bfb5-67247774b961.png)
+![image](https://user-images.githubusercontent.com/63115818/158149122-a1eee50d-8ccd-42d5-9ad5-2f16174b3f17.png)
 
 [Explication textuelle du schéma]
 
