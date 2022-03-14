@@ -4,10 +4,10 @@ Schéma représentant l'architecture de l'application Web :
 
 ![image](https://user-images.githubusercontent.com/63115818/158149122-a1eee50d-8ccd-42d5-9ad5-2f16174b3f17.png)
 
-Ce schéma représente les différentes interactions entre les éléments de notre projet.
+Ce schéma représente l'application et les différentes interactions entre le back end et le front end de notre projet.
 
-L'utilisateur interagit avec l'UI (User Interface) c’est-à-dire l'ensemble des éléments graphiques et textuels qui permettent une interaction entre l'utilisateur et le site. Ensuite l'API permet au frontend et au backend de communiquer entre eux grace à différentes requêtes.
-Le backend contient un serveur qui gère les demandes entrantes (les actions et les clics de l'utilisateur sur le frontend) ainsi, lorsque l'utilisateur clique sur quelque chose sur le site Web, il prépare une requête et la renvoie au serveur. Le backend est connecté a une base de données qui se compose des différentes collections qui contiennent les informations qui sont utilisées pour remplir les différents composants frontend du site Web.
+L'utilisateur interagit avec l'UI (User Interface) c’est-à-dire l'ensemble des éléments graphiques et textuels qui permettent une interaction entre l'utilisateur et le site. Ensuite l'API permet au frontend et au backend de communiquer entre eux grâce à différentes requêtes.
+Le backend contient un serveur qui gère les demandes entrantes (les actions et les clics de l'utilisateur sur le frontend) ainsi, lorsque l'utilisateur clique sur quelque chose sur le site Web, il prépare une requête et la renvoie au serveur. Le backend contient aussi une base de données qui se compose des différentes tables qui contiennent les informations qui sont utilisées pour remplir les différents composants frontend du site Web.
 
 # Backend
 
