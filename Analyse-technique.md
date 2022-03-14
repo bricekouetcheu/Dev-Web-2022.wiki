@@ -6,7 +6,7 @@ Schéma représentant l'architecture de l'application Web :
 
 Ce schéma représente les différentes interactions entre les éléments de notre projet.
 
-L'utilisateur interagit avec l'UI (User Interface) c’est-à-dire l'ensemble des éléments graphiques et textuels qui permettent une interaction entre l'utilisateur et le site. Ensuite permet au frontend et au backend de communiquer entre eux grace à différentes requêtes.
+L'utilisateur interagit avec l'UI (User Interface) c’est-à-dire l'ensemble des éléments graphiques et textuels qui permettent une interaction entre l'utilisateur et le site. Ensuite l'API permet au frontend et au backend de communiquer entre eux grace à différentes requêtes.
 
 # Backend
 
