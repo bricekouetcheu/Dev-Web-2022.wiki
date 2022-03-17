@@ -79,7 +79,6 @@ Il y a plusieurs raisons pour lesquelles Express.js est idéal pour le développ
 - permet de restituer dynamiquement des pages HTML en fonction de la transmission d'arguments aux modèles.
 
 
-
 ##  Choix
 Nous avons décidé d'utiliser NodeJS comme environnement de developpement et express JS comme Framework car il permet de gérer le frontend et le backend avec Javascript (fullStack).
 De plus, NodeJs permet le traitement de nombreuses requêtes simultanée et les gères très efficacement grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles.
