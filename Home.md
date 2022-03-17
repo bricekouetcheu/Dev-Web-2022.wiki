@@ -2,7 +2,7 @@
 
 ## Membres du groupe
 
-Nom | Pseudo Github | US décrite | US implémentée 
+Nom | Pseudo Github | US décrite | US implémentées 
 --- | ------------- | ---------- | -------------- 
 Brice kouetcheu | BriceKouetcheu| [Lien US](https://github.com/bricekouetcheu/Dev-Web-2022/issues/7)  | [Lien US] 
 Beaufils Liam | LiamBeaufils | [Lien US](https://github.com/bricekouetcheu/Dev-Web-2022/issues/11) | [Lien US] 
