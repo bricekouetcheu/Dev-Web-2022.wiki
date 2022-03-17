@@ -83,6 +83,10 @@ Il y a plusieurs raisons pour lesquelles Express.js est idéal pour le développ
 Nous avons décidé d'utiliser NodeJS comme environnement de developpement et express JS comme Framework car il permet de gérer le frontend et le backend avec Javascript (fullStack).
 De plus, NodeJs permet le traitement de nombreuses requêtes simultanée et les gères très efficacement grace à son modèle non bloquant, il permet plusieurs requêtes en parallèles.
 
+Nous avons également choisi MongoDB car nous voulons apprendre cette base de données. Il s'agit d'une compétence très demandée, grâce à la tendance autour de la stack MEAN ou MERN. Aujourd'hui de nombreux projets en entreprise utilisent la stack Node JS et Mongo Db.
+
+C'est également une solution pratique, MongoDB fonctionne en stockant nos données sous forme d'objets BSON, très similaire à l'objet JSON avec lesquels nous sommes très familiers.
+
 ## 2. Organisation du code
 
 ![image](https://user-images.githubusercontent.com/63115818/158071594-e638f89e-a2ea-4ea9-82e5-6b43c1bafd90.png)
