@@ -2,7 +2,7 @@
 
 Schéma représentant l'architecture de l'application Web :
 
-![image](https://user-images.githubusercontent.com/63115818/158149122-a1eee50d-8ccd-42d5-9ad5-2f16174b3f17.png)
+![](https://user-images.githubusercontent.com/64273779/159236870-461a3447-d57f-4fc9-9e6b-2f5f80eae4ec.png)
 
 Ce schéma représente l'application et les différentes interactions entre le back end et le front end de notre projet.
 
