@@ -137,11 +137,8 @@ Un système de gestion en JSON |
 Excellente performances |
 
 ##  Choix 
-Etant donnée que dans notre application nous possédons plusieurs tables qui sont toutes liées entre elles, nous avons decidé de partir sur un sgbd relation qui ici sera PostgreSql car premièrement il possède une documentation plus fournie que tous les autres, ce qui est un reel avantage dans l'apprentissage de se dernier, deuxièmement Tout ce qui est lié aux requêtes est meilleur avec PostgreSQL car il dispose d’un planificateur de requêtes sophistiqué et d’un optimiseur de requêtes ;
+Etant donnée que dans notre application nous possédons plusieurs tables qui sont toutes liées entre elles, nous avons decidé de partir sur un sgbd relation qui ici sera PostgreSql car premièrement il possède une documentation plus fournie que tous les autres, ce qui est un reel avantage dans l'apprentissage de se dernier, deuxièmement Tout ce qui est lié aux requêtes est meilleur avec PostgreSQL car il dispose d’un planificateur de requêtes sophistiqué et d’un optimiseur de requêtes.
 
-Nous avons également choisi MongoDB car nous voulons apprendre cette base de données. Il s'agit d'une compétence très demandée, grâce à la tendance autour de la stack MEAN ou MERN. Aujourd'hui de nombreux projets en entreprise utilisent la stack Node JS et Mongo Db.
-
-C'est également une solution pratique, MongoDB fonctionne en stockant nos données sous forme d'objets BSON, très similaire à l'objet JSON avec lesquels nous sommes très familiers.
 
 ## 2. Diagrammes
 
