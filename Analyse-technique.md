@@ -86,7 +86,7 @@ De plus, NodeJs permet le traitement de nombreuses requêtes simultanée et les 
 
 ## 2. Organisation du code
 
-![image](https://user-images.githubusercontent.com/63115818/158071594-e638f89e-a2ea-4ea9-82e5-6b43c1bafd90.png)
+https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/structure%20backend.png
 
 ## 3. Diagramme de classes UML
 
