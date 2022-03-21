@@ -203,12 +203,12 @@ Etant donné que Bootstrap est un framework populaire beaucoup de sites sous Boo
 Nous avons choisi Bootstrap car l’objectif est de créer un site Web simple mais professionnel et hautement responsive le plus rapidement possible.
 
 ## 3. Organisation du code
-![](https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/architecture%20frontend.png)
+![image](https://user-images.githubusercontent.com/63115818/159241577-08792e56-d01a-4f9c-bfa7-6feff11ad89e.png)
 
 
 ## 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![image](https://user-images.githubusercontent.com/63115818/159241339-b29c1089-14aa-4aca-a887-03d7d17435ab.png)
 
 ## 5.  Fonctionnement
 
