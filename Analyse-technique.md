@@ -137,7 +137,7 @@ Un système de gestion en JSON |
 Excellente performances |
 
 ##  Choix 
-Nous avons décidé d'utiliser Mongo DB car nous utilisons Node JS qui est très souvent associé à MongoDB. MongoDB est le plus populaire des systèmes de gestion de bases de données de type "orienté document", dont le langage de commande natif est JavaScript de plus leurs combinaisons permet de réduire sensiblement le nombre de langages mobilisés dans le projet.
+Etant donnée que dans notre application nous possédons plusieurs tables qui sont toutes liées entre elles, nous avons decidé de partir sur un sgbd relation qui ici sera PostgreSql car premièrement il possède une documentation plus fournie que tous les autres, ce qui est un reel avantage dans l'apprentissage de se dernier, deuxièmement Tout ce qui est lié aux requêtes est meilleur avec PostgreSQL car il dispose d’un planificateur de requêtes sophistiqué et d’un optimiseur de requêtes ;
 
 Nous avons également choisi MongoDB car nous voulons apprendre cette base de données. Il s'agit d'une compétence très demandée, grâce à la tendance autour de la stack MEAN ou MERN. Aujourd'hui de nombreux projets en entreprise utilisent la stack Node JS et Mongo Db.
 
@@ -177,7 +177,7 @@ Angular offre un framework officiel de JavaScript et ne documentation très éto
 Le principal avantage du Framework VueJs c’est qu’il est facile à utiliser, la performance est aussi l’un des avantages les plus importants de VueJs puisqu’il est plus performant qu’Angular et React mais pour les applications mobiles l’utilisation du Vue Native reste méconnue et ça lui nécessite encore beaucoup d’améliorations.
 
 ### Conclusion:
-Nous avons choisi React Js car son implémentation dans des anciennes applications reste très simple et pour les applications mobiles performantes et professionnelles le React Native reste meilleur par rapport à Angular et VueJs.
+Nous avons choisi React Js car son implémentation dans des anciennes applications reste très simple et pour les applications mobiles performantes et professionnelles. De plus grâce a la notion de composents qu'intègre React Js, on peut écrire du code qui pourra être réutilisé plusieurs fois dans l'application ce qui peut être un réel avantage 
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
