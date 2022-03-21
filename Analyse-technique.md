@@ -207,7 +207,6 @@ Nous avons choisi Bootstrap car l’objectif est de créer un site Web simple ma
 
 ## 3. Organisation du code
 
-![image](https://user-images.githubusercontent.com/63115818/158071631-4049f955-5c33-45c8-b518-0359c32b8726.png)
 
 ## 4. Apparence
 
