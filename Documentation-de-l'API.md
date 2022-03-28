@@ -1,14 +1,20 @@
-Cette page reprendra l'ensemble des endpoints publiés par votre API.  Par souci de clarté, organisez cette page : 
-- En commençant par un résumé des ressources, avec un lien vers la section correspondante
-- Ensuite, pour chaque ressource de votre API, 5 éléments doivent être fournis : 
-  - Une description de la ressource (ex : la ressource est un produit proposé par le commerce en ligne)
-  - Les endpoints liés à cette ressource et les méthodes accessibles 
-      Ex : GET /products/<id> => Fournit les informations spécifiques au produit avec l'ID indiqué
-  - Pour chaque endpoint, les paramètres éventuellement disponibles pour préciser la requête
-  - Un exemple de requête (Méthode + URL, ou encore, la ligne de commande Curl qui permet de tester le endpoint)
-  - Un exemple de réponse (Par ex. l'objet JSON renvoyé par le serveur)
+#Description :
 
-Voir par exemple l'[API Github (ici, la partie concernant les issues)](https://docs.github.com/en/rest/reference/issues#create-an-issue) 
+#Users :
 
-N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postman.  
+![image](https://user-images.githubusercontent.com/63115818/160370495-621a8e73-d75f-4ae5-b74b-aba526fc4568.png)
 
+#Books :
+
+![image](https://user-images.githubusercontent.com/63115818/160370542-62885ad7-4175-4a6b-90e6-271bd62a97b4.png)
+
+#Comments :
+
+![image](https://user-images.githubusercontent.com/63115818/160370602-dbde734f-5984-48a4-b385-6cbbad4c70ae.png)
+
+
+
+
+#documentation : 
+- https://www.ibm.com/docs/fr/odm/8.5.1?topic=api-rest-response-codes-error-messages
+- https://developers.google.com/books
