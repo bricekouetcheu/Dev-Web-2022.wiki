@@ -58,7 +58,13 @@ Les interactions se font par team, le client est invité à une réunion afin de
 
 # Conception de l'UI
 
-1. Présentation des principes de conception UI/UX 
+### UI : Interface utilisateur
+
+Nous avons en premier lieu contacté notre client monsieur Bernard Saintes afin de respecter ses demandes pour l'interface graphique.
+La seule contrainte qu'il nous a imposée c'est plusieurs onglets visibles, afin de voir les différentes catégories. 
+Nous avons décidé de ne pas s'éloigner du design original de son site actuel, notamment de l'onglet lecture qui est proche de ce que nous voulons afficher sur le notre site, afin de rester proche de la clientèle de sa librairie qui est déjà potentiellement habituée au design de son site.
+
+### UX : Expérience utilisateur
 
 # Inscription :
 ![image](https://user-images.githubusercontent.com/63115818/154981474-0dd67eb7-baa8-4e70-a028-2eb4d0d47541.png)
