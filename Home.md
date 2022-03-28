@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 Brice kouetcheu | BriceKouetcheu| [Lien US](https://github.com/bricekouetcheu/Dev-Web-2022/issues/7)  | [Lien US] 
 Beaufils Liam | LiamBeaufils | [Lien US](https://github.com/bricekouetcheu/Dev-Web-2022/issues/11) | [Lien US] 
 Devashish Basnet | Devashish7777 | [Lien US](https://github.com/bricekouetcheu/Dev-Web-2022/issues/12) | [Lien US] 
-Montalto Logan | Logan-Montalto | [Lien US] | [Lien US] 
+Montalto Logan | Logan-Montalto | [Lien US](https://github.com/bricekouetcheu/Dev-Web-2022/issues/13) | [Lien US] 
 
 
 ## Description du projet
