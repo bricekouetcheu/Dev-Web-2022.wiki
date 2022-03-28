@@ -1,4 +1,5 @@
 # Description :
+Notre API utilise différentes ressources : users, books, comments.
 
 # Users :
 
