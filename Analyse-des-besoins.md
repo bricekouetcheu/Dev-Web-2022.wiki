@@ -66,6 +66,9 @@ Nous avons décidé de ne pas s'éloigner du design original de son site actuel,
 
 ### UX : Expérience utilisateur
 
+Pour que l'expérience utilisateur soit la plus agréable possible nous avons décidé de nous concentrer sur une interface accessible et facile à prendre en main pour tout type de support, un design cohérent des fonctionnalités intuitives.
+Nous voulons que notre site soit responsive pour pouvoir s'adapter à toutes les résolutions d'écran (Smartphone, tablette, grands écrans…) et que le temps de chargement soit rapide étant donné que les utilisateurs veulent de plus en plus souvent un accès rapide à l'information et aux services. 
+
 # Inscription :
 ![image](https://user-images.githubusercontent.com/63115818/154981474-0dd67eb7-baa8-4e70-a028-2eb4d0d47541.png)
 
