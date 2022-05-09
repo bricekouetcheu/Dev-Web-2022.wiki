@@ -32,9 +32,9 @@ pour notre projet nous avons decidé de mettre en place 3 types de test
 
 # Tests individuels
 
-## Etudiant 1
+## brice kouetcheu
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+[Bilan personnel de la réalisation des tests de l'US implémentée. ] ma userstory étant la fonctionnalité d'ajout de commentaires, j'ai donc mis en place  des test sur les routes correspondantes(POST COMMENTS et GET comments). 
 [Lien vers le code de test produit par l'étudiant]
 [Tableau de valeurs input/output utilisés pour chaque test]
 
