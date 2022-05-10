@@ -11,10 +11,11 @@ Les éléments importants qu'il faut absolument sécuriser sont :
 
 ## Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+Les plus grands risque possible sont : 
+
+- les injections
+- authentification interrompue et gestion des sessions
+- 
 
 Classez ces menaces en fonction du risque.]
 
