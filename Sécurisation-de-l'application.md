@@ -1,6 +1,5 @@
 # Analyse de la sécurité
 
-## Biens à protéger
 
 ## Les éléments importants qu'il faut absolument sécuriser sont : 
 
