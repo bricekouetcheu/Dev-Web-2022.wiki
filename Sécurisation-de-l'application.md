@@ -19,7 +19,6 @@ Les plus grands risques possible sont :
 - script inter-sites
 
 
-Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
 
