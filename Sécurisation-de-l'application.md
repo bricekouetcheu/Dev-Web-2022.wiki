@@ -2,12 +2,12 @@
 
 ## Biens à protéger
 
-Les éléments importants qu'il faut absolument sécuriser sont : 
+###Les éléments importants qu'il faut absolument sécuriser sont : 
 
-- l'authentification
-- le contrôle d'accès
-- l'intégrité des données
-- la confidentialité des données
+#### l'authentification
+#### le contrôle d'accès
+####  l'intégrité des données
+####  la confidentialité des données
 
 ## Risques
 
