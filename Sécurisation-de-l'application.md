@@ -11,7 +11,7 @@ Les éléments importants qu'il faut absolument sécuriser sont :
 
 ## Risques
 
-Les plus grands risque possible sont : 
+Les plus grands risques possible sont : 
 
 - les injections
 - authentification interrompue et gestion des sessions
@@ -23,7 +23,11 @@ Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+Nous avons mit en place un système de hashage pour les mots de passes, elles sont enregistré dans notre base de données crypté.
+
+Aucun mot-de-passe ne figure dans notre code tels que la base de données ou ceux des utilisateurs.
+
+
 
 ## Suivi de la sécurisation
 
