@@ -23,10 +23,9 @@ Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
 
-Nous avons mit en place un système de hashage pour les mots de passes, elles sont enregistré dans notre base de données crypté.
-
-Aucun mot-de-passe ne figure dans notre code tels que la base de données ou ceux des utilisateurs.
-
+- Nous avons mit en place un système de hashage pour les mots de passes, elles sont cryptés et enregistré dans notre base de données.
+- Aucun mot-de-passe ne figure dans notre code tels que la base de données ou ceux des utilisateurs.
+- Pour tout les champs texte les charactères spéciaux de codeur ne sont pas accessible tels que : "<>/\"'&?:;[]{}"
 
 
 ## Suivi de la sécurisation
