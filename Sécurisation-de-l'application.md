@@ -6,13 +6,24 @@
 ### l'authentification
 
 L’authentification consiste à savoir lier, grâce à une caractéristique discriminante, une identité à une entité donnée d’un système, Elle s’applique à l’utilisateur.
-
 - Comment s’assure-t-on que notre utilisateur est bien la personne qu’il prétend être ?
 - Comment lutter contre l’espionnage, la capture et la réutilisation des mots de passe dans une autre partie du système ou sur autre application par exemple ?
 
 ### le contrôle d'accès
+
+Une fois authentifié, l’utilisateur souhaite accéder à des fonctionnalités offertes par l’application. Au préalable, il faut contrôler s’il a le droit d’y accéder.
+Par exemple avoir la capacité de lier une ressource (une base de données par exemple) avec des droits d’accès à cette ressource.
+
+
 ###  l'intégrité des données
+
+Elle fait référence à la fiabilité et à la crédibilité des données de notre application.
+Il s’agit ici de prévenir l’altération volontaire ou accidentelle d’une donnée ou des services d’un système.
+
 ###  la confidentialité des données
+
+La confidentialité des données est la protection des communications ou des données stockées contre l'interception et la lecture par des personnes non autorisées.
+La confidentialité des données doit être assurée lors d’échange de données sensibles (mot de passe, données bancaires ou médicales.) 
 
 ## Risques
 
@@ -22,8 +33,6 @@ Les plus grands risques possible sont :
 - authentification interrompue et gestion des sessions
 - mauvaise configuration de la sécurité
 - script inter-sites
-
-
 
 ## Contre-mesures
 
