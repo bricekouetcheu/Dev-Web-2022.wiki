@@ -5,6 +5,12 @@
 ### Les éléments importants qu'il faut absolument sécuriser sont : 
 
 #### l'authentification
+
+L’authentification consiste à savoir lier, grâce à une caractéristique discriminante, une identité à une entité donnée d’un système, Elle s’applique à l’utilisateur.
+
+- Comment s’assure-t-on que notre utilisateur est bien la personne qu’il prétend être ?
+- Comment lutter contre l’espionnage, la capture et la réutilisation des mots de passe dans une autre partie du système ou sur autre application par exemple ?
+
 #### le contrôle d'accès
 ####  l'intégrité des données
 ####  la confidentialité des données
