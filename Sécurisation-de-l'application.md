@@ -15,7 +15,9 @@ Les plus grands risque possible sont :
 
 - les injections
 - authentification interrompue et gestion des sessions
-- 
+- mauvaise configuration de la sécurité
+- script inter-sites
+
 
 Classez ces menaces en fonction du risque.]
 
