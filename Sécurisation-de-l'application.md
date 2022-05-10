@@ -25,7 +25,7 @@ Classez ces menaces en fonction du risque.]
 
 - Nous avons mit en place un système de hashage pour les mots de passes, elles sont cryptés et enregistré dans notre base de données.
 - Aucun mot-de-passe ne figure dans notre code tels que la base de données ou ceux des utilisateurs.
-- Pour tout les champs texte les charactères spéciaux permetant de faire des injections ne sont pas accessible tels que : "<>/\"'&?:;[]{}"
+- Pour tout les champs texte les charactères spéciaux permettant de faire des injections ne sont pas accessible tels que : "<>/\"'&?:;[]{}"
 
 
 ## Suivi de la sécurisation
