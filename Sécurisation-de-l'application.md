@@ -36,10 +36,11 @@ Les plus grands risques possible sont :
 
 ## Contre-mesures
 
+- authentification par identifiant et mot de passe, authentification par certificat, authentification par carte
 - Nous avons mit en place un système de hashage pour les mots de passes, elles sont cryptés et enregistré dans notre base de données.
 - Aucun mot-de-passe ne figure dans notre code tels que la base de données ou ceux des utilisateurs.
 - Pour tout les champs texte les charactères spéciaux permettant de faire des injections ne sont pas accessible tels que : "<>/\"'&?:;[]{}"
-
+- Nous avons attribué à l’utilisateur un rôle (utilisateur, éditeur, administrateur) qui va lui octroyer des privilèges sur des ressources manipulées par l’application.
 
 ## Suivi de la sécurisation
 
