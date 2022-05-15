@@ -8,7 +8,7 @@ code .
 npm i -s react-dom react-router-dom node-sass@4.14.1
 
 # Qualité du code
-
+Dans notre application, nous avons decider par convention de nommer toutes les fonctions en anglais, 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 
 # Bilan global de la réalisation
