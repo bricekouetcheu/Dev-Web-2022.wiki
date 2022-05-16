@@ -34,7 +34,6 @@ pour notre projet nous avons decidé de mettre en place 3 types de test
 ## brice kouetcheu
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ] ma userstory étant la fonctionnalité d'ajout de commentaires, j'ai donc mis en place  des test sur les routes correspondantes(POST COMMENTS et GET comments). 
-[lien vers les test ecrits par l'etudiant](![Lien vers le code de test produit par l'etudiant](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/Backend/_test_/Controllers.test.js)# Présentation globale des tests)
-
+[lien vers les test écrits par l'étudiant](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/Backend/_test_/Controllers.test.js)
 
 
