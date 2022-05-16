@@ -45,6 +45,8 @@ Les plus grands risques possible sont :
 ## Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+l'idée ici est de mettre en  place des scripts qui de façon régulière feront des requetés sur la base de données et nous devrons comparer les données obtenues a chaque iteration.
+
 
 # Validation de la sécurité
 
@@ -55,11 +57,13 @@ Les plus grands risques possible sont :
 ## Contraintes légales
 
 [Présentation des contraintes légales s'appliquant à votre application]
+Dans notre projet les seules données sensibles que nous recueillons sont les adresses email des différents utilisateurs. Il est donc de notre responsabilité de les garder confidentielles
 
-## Mise en oeuvre de ces contraintes
+## Mise en œuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
 # Bilan
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+
