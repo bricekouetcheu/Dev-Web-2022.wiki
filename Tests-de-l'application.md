@@ -28,7 +28,7 @@ pour notre projet nous avons decidé de mettre en place 3 types de test
 
 ## Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+![bilan des test ](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/frontend/src/assets/test%20coverage.png)
 
 # Tests individuels
 
