@@ -9,11 +9,13 @@ pour notre projet nous avons decidé de mettre en place 3 types de test
 ## Tests unitaires : Bilan
 
 [A indiquer : 
-- le nombre de test, 
-- la méthodologie pour le choix des valeurs d'input, 
+- le nombre de test: 7
+- la méthodologie pour le choix des valeurs d'input : ici comme valeur d'entrée nous avons choisi les différentes routes de notre API
 - les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
+- si possible la couverture des tests concernés. 
+![bilan des test ](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/frontend/src/assets/test%20coverage.png) 
+- Le lien vers le code des tests en question:
+[lien vers les test](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/Backend/_test_/Controllers.test.js)
 ]
 
 ## Tests d'intégration : Bilan 
