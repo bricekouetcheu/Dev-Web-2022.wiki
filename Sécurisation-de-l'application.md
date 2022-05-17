@@ -12,7 +12,8 @@ L’authentification consiste à savoir lier, grâce à une caractéristique dis
 ### le contrôle d'accès
 
 Une fois authentifié, l’utilisateur souhaite accéder à des fonctionnalités offertes par l’application. Au préalable, il faut contrôler s’il a le droit d’y accéder.
-Par exemple avoir la capacité de lier une ressource (une base de données par exemple) avec des droits d’accès à cette ressource.
+Le pouvoir de supprimer ou utiliser des données propres au site web.
+
 
 
 ###  l'intégrité des données
@@ -29,7 +30,7 @@ La confidentialité des données doit être assurée lors d’échange de donné
 
 Les plus grands risques possible sont : 
 
-- les injections
+- les injections 
 - authentification interrompue et gestion des sessions
 - mauvaise configuration de la sécurité
 - script inter-sites
