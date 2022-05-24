@@ -12,6 +12,9 @@ Il nous fourni également un nom de domaine https://projetdev2022.firebaseapp.co
 
 A noter que pour ce projet nous avons choisi la formule gratuite.
 
+
+![](https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/frontend_deploy.png)
+
 2. ***BACKEND***
 
 
