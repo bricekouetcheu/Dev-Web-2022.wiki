@@ -38,9 +38,16 @@ L'un des bugs rencontré dans notre application est le format de l'heure . En ef
 
 ## Bilan [brice ronald kouetcheu]
 
-[Lien vers la description de l'US implémentée]
+[Lien vers la user story implementée](https://github.com/bricekouetcheu/Dev-Web-2022/issues/7) 
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+* Bilan de la réalisation
+
+Afin de récupérer les informations de l'auteur du commentaire de façon dynamique, j'ai du mettre en place une session utilisateur dans un premier temps grâce au local storage et au systeme de token, Ensuite coté backend j'ai protégé la route permettant d'ajouter un commentaire, Ainsi, un utilisateur non authentifié ou ayant token erroné ne peut ajouter de commentaire.
+
+* Difficultés rencontrées
+
+la principale difficulté rencontrée fut celle de la gestion des sessions utilisateur coté REACT JS. j'ai également eu des soucis dans la mise a jour instantanée du nombre d'avis a la suite d'un nouvel ajout
 
 ## Bilan [nom étud. 2]
 
