@@ -20,7 +20,10 @@ A noter que pour ce projet nous avons choisi la formule gratuite.
 
 le déploiement de notre backend s'est fait sur [Heroku](https://www.heroku.com/home) qui est Heroku est une plateforme en tant que service basée sur le cloud (PaaS). Cette solution aide les développeurs et les entreprises à créer, fournir, faire évoluer et surveiller leurs applications de la meilleure façon possible. 
 
-Dans un premier temps, nous avons déployer notre API et grâce son module HerokuPostgres, nous avons crée une base de données également hébergée dans le cloud qui communique avec cette dernière.
+Dans un premier temps, nous avons déployer notre API et grâce son module HerokuPostgres, nous avons crée une base de données également hébergée dans le cloud qui communique avec cette dernière. 
+comme on peut le lire [ici](https://www.heroku.com/policy/security), Heroku garantie a notre application une réelle couche de sécurité, de plus Chaque base de données nécessite un nom d'utilisateur et un mot de passe uniques qui ne sont valides que pour cette base de données spécifique et qui sont uniques à une seule application. Les clients disposant de plusieurs applications et bases de données se voient attribuer des bases de données et des comptes distincts par application pour atténuer le risque d'accès non autorisé entre les applications. Les connexions des clients aux bases de données postgres nécessitent un cryptage SSL pour garantir un niveau élevé de sécurité et de confidentialité 
+
+![](https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/backend_deploy.png)
 
 # Technique de déploiement
 
