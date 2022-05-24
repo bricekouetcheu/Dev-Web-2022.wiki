@@ -58,7 +58,7 @@ Dans notre projet les seules données sensibles que nous recueillons sont les ad
 
 ## Mise en œuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet] 
 
 # Bilan
 
