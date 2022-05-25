@@ -1,6 +1,4 @@
 # Choix du serveur d'hébergement
-
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 Nous avons décidé de déployer notre site en deux etapes:
 
 1. ***FRONTEND***
@@ -27,4 +25,71 @@ comme on peut le lire [ici](https://www.heroku.com/policy/security), Heroku gara
 
 # Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+
+![](https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/Architechture%20deploiment.png)
+
+## METHODOLOGIES DE DEPLOIEMENT
+
+1. FRONTEND
+
+* Dans le repertoire frontend de notre application, on installera les outils Firebase
+```
+npm install firebase-tools -g
+
+```
+* Connexion au compte firebase via le terminal
+```
+npm install firebase-tools -g
+
+```
+* Initialisation de firebase dans l'application react
+```
+firebase init
+
+```
+cette commande génèrera une question a laquelle il faudra choisir ***Hébergement : configurez et déployez les sites d'hébergement Firebase*** . Ensuite on choisira un projet existant (crée au préalables le site web firebase).
+
+Vous devrez maintenant spécifier le dossier dans lequel Firebase recherchera les actifs à déployer. Par défaut, Create React App générera un dossier ***build*** qui contiendra les actifs de production.
+
+La dernière option est de savoir si Firebase doit écraser ou non votre fichier build/index.html. Si vous n'avez pas encore créé de build pour votre application, vous ne verrez pas cette option. Cependant, vous voudrez entrer N(Non) pour cette option.
+
+Une fois l'initialisation terminée, vous devriez voir 2 nouveaux fichiers ***.firebaserc***, ***firebase.json***. Ces fichiers sont générés automatiquement et vous souhaiterez les enregistrer et les valider dans votre référentiel git, car ils hébergent votre configuration d'hébergement firebase. Vous pouvez ignorer le ***.firebaserépertoire*** pour l'instant.
+
+* Deploiement de l'application 
+´´´
+firebase deploy
+
+´´´
+Firebase génèrera un nom de domaine qui ressemblerait a ca : https://NOM_DU_PROJET.firebaseapp.com/
+
+
+
+2. BACKEND
+* on crée un compte heroku, ensuite on crée un projet
+
+* télécharger et installer [The heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) 
+ 
+* Connexion a son compte via heroku CLI
+```
+heroku login
+
+```
+
+* Utilisation de  Git pour cloner le code source du projet crée au préalable sur votre machine locale.
+```
+$ heroku git:clone -a Nom_du_projet
+$ cd Nom_du_projet
+
+```
+*déploiement des changements
+```
+$ git add .
+$ git commit -am "make it better"
+$ git push heroku master
+
+```
+A noter que l'idée a la base était d'automatiser le déploiement via des commits sur le repo GitHub mais suite a une attaque subie par heroku il y'a quelques jours, cette fonctionnalité n'est pour le moment pas disponible. vous pouvez trouver plus d'informations a ce sujet [ici](https://status.heroku.com/incidents/2413)
+
+
+
+
