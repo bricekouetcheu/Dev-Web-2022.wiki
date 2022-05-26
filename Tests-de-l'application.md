@@ -9,6 +9,13 @@ pour notre projet nous avons decidé de mettre en place 3 types de test
 ## Tests unitaires : Bilan
 
 [A indiquer : 
+
+## Tests d'intégration : Bilan 
+
+[Idem]
+
+
+## Tests end-to-end : Bilan 
 - le nombre de test: 7
 - la méthodologie pour le choix des valeurs d'input : ici comme valeur d'entrée nous avons choisi les différentes routes de notre API
 - les tableaux input/output utilisés pour construire les tests 
@@ -18,16 +25,12 @@ pour notre projet nous avons decidé de mettre en place 3 types de test
 [lien vers les test](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/Backend/_test_/Controllers.test.js)
 ]
 
-## Tests d'intégration : Bilan 
-
-[Idem]
-
-
-## Tests end-to-end : Bilan 
 
 [Idem] 
 
 ## Bilan général des tests
+
+Afin de créer nos tests, nous avons mis en place un environnement de test et par consequent une base de données de test. Notre application n'ayant pas beaucoup de petits bouts de code, nous nous sommes atteler a écrire des tests d'intégration sur les différentes routes de l'API
 
 ![bilan des test ](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/frontend/src/assets/test%20coverage.png)
 
@@ -35,7 +38,19 @@ pour notre projet nous avons decidé de mettre en place 3 types de test
 
 ## brice kouetcheu
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ] ma userstory étant la fonctionnalité d'ajout de commentaires, j'ai donc mis en place  des test sur les routes correspondantes(POST COMMENTS et GET comments). 
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+
+Ma userstory étant la fonctionnalité d'ajout de commentaires, j'ai donc mis en place  des test sur les routes correspondantes(POST COMMENTS et GET comments). 
 [lien vers les test écrits par l'étudiant](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/Backend/_test_/Controllers.test.js)
+
+input         | output |
+------------- | ------------- |
+ [ {
+
+
+
+      }]
+               | Content Cell  |
+ 
 
 
