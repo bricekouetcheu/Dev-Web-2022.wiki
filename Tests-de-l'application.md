@@ -43,14 +43,57 @@ Afin de créer nos tests, nous avons mis en place un environnement de test et pa
 Ma userstory étant la fonctionnalité d'ajout de commentaires, j'ai donc mis en place  des test sur les routes correspondantes(POST COMMENTS et GET comments). 
 [lien vers les test écrits par l'étudiant](https://github.com/bricekouetcheu/Dev-Web-2022/blob/test/Backend/_test_/Controllers.test.js)
 
-input         | output |
-------------- | ------------- |
- [ {
+```
+ describe("GET comments / ", () => {
+    test("It should respond with an array of comments", async () => {
+      const response = await request(app).get("/api/books/single/71nDBQAAQBAJ/comments");
+     expect(response.body.length).toEqual(comments.length);
+      expect(response.status).toBe(200);
+    });
+  });
+```
+![](https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/getcomments.png)
 
 
 
-      }]
-               | Content Cell  |
- 
+
+```
+ describe("Post Endpoints", () => {
+    it("should create a new comment", async () => {
+      const res = await request(app)
+        .post("/api/books/single/cdsedsd/comment")
+        .send({
+          description: "super livre",
+          authors: "brice",
+        })
+      expect(res.statusCode).toEqual(200)
+     
+    })
+  })
+
+```
+
+![](https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/nouveau%20commentaire.png)
+
+
+
+```
+  describe("Post Endpoints", () => {
+    it("should not create a new comment", async () => {
+      jest.setTimeout(30000);
+      const res = await request(app)
+        .post("/api/books/single/comment")
+        .send({
+          
+          
+        })
+      expect(res.status).toEqual(404)
+     
+    })
+  })
+
+```
+
+![](https://github.com/bricekouetcheu/Dev-Web-2022/blob/main/pas%20de%20post.png)
 
 
